@@ -50,7 +50,7 @@ Close the game before installing.
 
 - Second Son: Ukrainian text, run-time slots and patch strings have been seen working in game (shadPS4).
   The most recent glyph redesigns have not been confirmed in game yet.
-- First Light: builds pass the file checks; **not confirmed in game**.
+- First Light: the interface has been checked in game; the rest has not been confirmed yet.
 - Real PS4 hardware has not been tested.
 
 ## Building from source
