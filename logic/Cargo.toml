@@ -1,0 +1,19 @@
+[package]
+name = "studio-logic"
+version = "0.1.0"
+edition = "2021"
+description = "Project database, QA, glossary, translation memory, search and statistics for SecondSon Localization Studio (no UI, no game-format code)"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+regex = "1"
+csv = "1"
+quick-xml = "0.36"
+calamine = "0.34"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+rust_xlsxwriter = "0.79"
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,22 @@
+[package]
+name = "secondson-studio"
+version = "0.1.0"
+edition = "2021"
+description = "SecondSon Localization Studio - CAT editor for inFAMOUS: Second Son"
+
+[lib]
+name = "secondson_studio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+secondson-core = { path = "../core" }
+studio-logic = { path = "../logic" }
+

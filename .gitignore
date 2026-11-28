@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+src-tauri/gen/
+.DS_Store
+*.tsbuildinfo
+# never commit game files or game text
+*.xpps
+*.psarc
+*.ssproj
